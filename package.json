@@ -1,0 +1,23 @@
+{
+  "name": "runescape-dragonwilds-tools",
+  "version": "1.0.0",
+  "description": "Quick reference tools and calculators for RuneScape: Dragonwilds - item IDs, drop rates, and crafting recipes",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "runescape",
+    "dragonwilds",
+    "game-tools",
+    "calculator",
+    "wiki"
+  ],
+  "author": "Dragonwilds Guide",
+  "license": "MIT",
+  "homepage": "https://dragonwildsguide.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/edwardzhou1980/runescape-dragonwilds-tools.git"
+  }
+}
